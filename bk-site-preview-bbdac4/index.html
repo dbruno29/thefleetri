@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bruno &amp; Kranz Modular Homes</title>
+<meta name="description" content="Factory-built modular homes and ADUs, finished on site in cedar to match your house. Narragansett-based builder of record.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, crafted, local builder; plain words, no hype.
+   IDEA: a cedar sample board: the site behaves like a builder's finish board, factory-square layout, hand-finished detail.
+   PICTURE: an inline drawing of a shingled main house with a matching ADU on a South County lot.
+   COLOUR and TYPE: navy #1F3A4D dominant, cedar #9A5B34 support, warm paper ground (DJ's chosen scheme); Libre Caslon Text + Inter.
+   LAYOUT: full-width navy hero band, paper bands below, cedar rule lines; one column on phones. */
+:root{color-scheme:light dark;
+--bg:light-dark(#F7F3EC,#121a20);--card:light-dark(#ffffff,#1a252d);--ink:light-dark(#1C2328,#E8E4DC);--muted:light-dark(#4A5560,#A9B3BA);
+--navy:#1F3A4D;--navy2:light-dark(#1F3A4D,#16303f);--cedar:light-dark(#9A5B34,#D08A5C);--cedarbg:#9A5B34;--line:light-dark(#D8CFC2,#33414b);--sand:light-dark(#E9D3BF,#E9D3BF)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:21px}
+p{margin:0;text-wrap:pretty}
+a{color:var(--cedar)}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.draft{background:#2b2b2b;color:#f2f2f2;font-size:13px;padding:8px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.draft b{font-weight:600}.draft .seg{display:inline-flex;border:1px solid #666;border-radius:6px;overflow:hidden}
+.draft button{background:none;color:#f2f2f2;border:0;padding:6px 12px;font:inherit;cursor:pointer;min-height:32px}
+.draft button[aria-pressed=true]{background:#f2f2f2;color:#1c1c1c}
+.draft button:focus-visible,.nav a:focus-visible,.btn:focus-visible{outline:2px solid #E9D3BF;outline-offset:2px}
+header.top{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:14px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.logo-slot{width:44px;height:44px;border:1px dashed #9fb0bd;border-radius:6px;display:grid;place-items:center}
+.logo-name{font-family:'Libre Caslon Text',serif;font-size:22px;line-height:1.05}
+.logo-sub{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sand)}
+.logo-tag{max-width:150px;line-height:1.3;font-family:'Libre Caslon Text',serif;font-style:italic;font-size:13px;color:var(--sand)}
+.nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;align-items:center}
+.nav a{color:#DCE3E8;text-decoration:none;font-size:15px;padding:8px 0;min-height:44px;display:inline-flex;align-items:center}
+.nav a[aria-current=page]{color:#fff;box-shadow:inset 0 -2px 0 var(--sand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;background:var(--cedarbg);color:#fff;text-decoration:none;font-weight:600;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid currentColor;color:inherit}
+.nav .btn{min-height:42px;color:#fff}
+.hero{background:var(--navy2);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.hero p.sub{color:#DCE3E8;font-size:18px;margin:18px 0 28px;max-width:560px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+.scene{width:100%;height:auto;display:block;border-radius:8px}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cols2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:start}
+.kicker{font-size:14px;color:var(--cedar);font-weight:600;margin-bottom:8px}
+.rule{border-top:4px solid var(--cedarbg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:22px}
+.card h3{color:var(--ink);margin-bottom:8px}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px}
+.steps li::before{content:counter(s);display:block;font-family:'Libre Caslon Text',serif;font-size:28px;color:var(--cedar);line-height:1;margin-bottom:10px}
+.steps b{display:block;margin-bottom:4px}
+.steps.long{grid-template-columns:minmax(0,1fr)}
+.steps.long li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:0 14px}.steps.long li::before{grid-row:span 2;margin:0}
+.ticks{padding-left:20px;margin:12px 0 0}.ticks li{margin-bottom:8px}
+.ph{border:1px dashed var(--line);border-radius:8px;min-height:220px;display:grid;place-items:center;color:var(--muted);font-size:14px;padding:16px;text-align:center;background:var(--card)}
+.flag{color:var(--cedar);font-weight:600}
+.lead{font-size:18px;color:var(--muted);max-width:720px;margin-top:14px}
+.page{display:none}.page.on{display:block}
+details{border-top:1px solid var(--line);padding:16px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:17px;min-height:32px}
+details p{margin-top:10px;color:var(--ink);max-width:760px}
+form{display:grid;gap:16px;max-width:620px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);min-height:48px}
+textarea{min-height:120px}
+.note{font-size:14px;color:var(--muted)}
+.cta{background:var(--navy2);color:#fff}.cta .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+footer{background:#15293a;color:#C9D3DA;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
+footer a{color:#E9D3BF}
+.tel{white-space:nowrap}
+@media(max-width:900px){.hero .wrap,.cols2{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cols3,.steps{grid-template-columns:minmax(0,1fr)}.nav{margin-left:0}.top .wrap{gap:4px 16px}}
+@media(prefers-reduced-motion:no-preference){.page.on{animation:fade .25s ease}@keyframes fade{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+
+<div class="draft" role="region" aria-label="Draft preview controls">
+  <b>Draft preview, not public</b>
+  <span>Positioning:</span>
+  <span class="seg" id="posSeg">
+    <button type="button" data-pos="A" aria-pressed="true">A · ADU match</button>
+    <button type="button" data-pos="B" aria-pressed="false">B · Coastal &amp; historic</button>
+    <button type="button" data-pos="C" aria-pressed="false">C · Rental season</button>
+  </span>
+  <span>Tagline:</span>
+  <span class="seg" id="tagSeg">
+    <button type="button" data-tag="on" aria-pressed="true">On</button>
+    <button type="button" data-tag="off" aria-pressed="false">Off</button>
+  </span>
+  <span style="color:#bbb">Prices and registration number are placeholders.</span>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#home">
+      <img src="logo-arched-reversed.svg" alt="Bruno &amp; Kranz Modular Homes" width="179" height="70" style="display:block;height:70px;width:auto">
+      <span class="logo-tag" id="tagline"></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#how-it-works">How it works</a>
+      <a href="#cedar-match">The cedar match</a>
+      <a href="#adus" data-lead="A">ADUs</a>
+      <a href="#coastal-historic" data-lead="B">Coastal &amp; historic</a>
+      <a href="#rental" data-lead="C">Rental timeline</a>
+      <a href="#about">About</a>
+      <a href="#questions">Questions</a>
+      <a class="btn" href="#contact">Book a site visit</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="page" id="p-home">
+  <div class="hero band">
+    <div class="wrap">
+      <div>
+        <h1 id="heroH"></h1>
+        <p class="sub" id="heroS"></p>
+        <div class="acts">
+          <a class="btn" id="heroB" href="#contact"></a>
+          <a class="btn ghost" id="heroL" href="#cedar-match"></a>
+        </div>
+      </div>
+      <svg class="scene" viewBox="0 0 640 400" role="img" aria-label="A cedar-shingled house with a matching ADU behind it on a coastal lot">
+        <defs>
+          <pattern id="sh" width="14" height="10" patternUnits="userSpaceOnUse"><rect width="14" height="10" fill="#B07448"/><path d="M0 9.5h14M7 0v5M0 5h14M3 5v5M10 5v5" stroke="#8a5432" stroke-width="1"/></pattern>
+          <pattern id="sh2" width="12" height="9" patternUnits="userSpaceOnUse"><rect width="12" height="9" fill="#A86C43"/><path d="M0 8.5h12M6 0v4.5M0 4.5h12M2 4.5v4.5M9 4.5v4.5" stroke="#85502f" stroke-width="1"/></pattern>
+          <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c4b62"/><stop offset="1" stop-color="#5d7f93"/></linearGradient>
+        </defs>
+        <rect width="640" height="400" fill="url(#sky)"/>
+        <circle cx="520" cy="80" r="34" fill="#E9D3BF" opacity=".85"/>
+        <rect y="236" width="640" height="26" fill="#3d6478"/>
+        <path d="M0 240h640" stroke="#9fb7c4" stroke-width="1" opacity=".6"/>
+        <path d="M0 262c120-10 260 6 380-4s200-6 260 0V400H0z" fill="#C9B48E"/>
+        <path d="M0 300c140-14 300 4 640-10V400H0z" fill="#7d8f5a"/>
+        <!-- main house -->
+        <path d="M70 300V190h200v110z" fill="url(#sh)"/>
+        <path d="M54 194 170 112l116 82z" fill="#3a3f44"/>
+        <path d="M54 194 170 112l116 82" fill="none" stroke="#f4efe6" stroke-width="5"/>
+        <rect x="200" y="128" width="20" height="40" fill="#5b3a28"/>
+        <rect x="70" y="296" width="200" height="6" fill="#f4efe6"/>
+        <path d="M66 190v112M274 190v112" stroke="#f4efe6" stroke-width="6"/>
+        <g fill="#26404f" stroke="#f4efe6" stroke-width="4"><rect x="96" y="210" width="34" height="44"/><rect x="210" y="210" width="34" height="44"/><rect x="155" y="246" width="30" height="54"/></g>
+        <!-- ADU -->
+        <path d="M372 302v-80h132v80z" fill="url(#sh2)"/>
+        <path d="M360 226 438 170l78 56z" fill="#3a3f44"/>
+        <path d="M360 226 438 170l78 56" fill="none" stroke="#f4efe6" stroke-width="4"/>
+        <path d="M368 222v82M508 222v82" stroke="#f4efe6" stroke-width="5"/>
+        <rect x="372" y="298" width="132" height="5" fill="#f4efe6"/>
+        <g fill="#26404f" stroke="#f4efe6" stroke-width="3.5"><rect x="390" y="242" width="28" height="34"/><rect x="452" y="252" width="26" height="50"/></g>
+        <!-- grass -->
+        <g stroke="#5f7244" stroke-width="2" fill="none"><path d="M20 330q4-18 0-30M30 332q6-16 2-28M560 326q4-18 0-28M572 328q6-14 2-26M590 330q-2-16 4-26"/></g>
+        <text x="438" y="352" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="#1C2328">Matched cedar, trim and roofline</text>
+      </svg>
+    </div>
+  </div>
+  <div class="band"><div class="wrap">
+    <p class="kicker">What we do</p>
+    <h2>A modular home, finished by hand.</h2>
+    <p class="lead">Bruno &amp; Kranz is a Rhode Island general contractor for modular homes and ADUs. Your home is built in a factory, set on your foundation by crane, and finished on site by our own hands. We manage the whole job, from permits to the last coat of paint, with one contract and one point of contact.</p>
+    <div class="cols3" style="margin-top:36px">
+      <div class="card rule"><h3>Factory built</h3><p>Modules are built indoors to code, out of the weather, while your site work happens at the same time.</p></div>
+      <div class="card rule"><h3>Hand finished</h3><p>Cedar siding, trim and interior finish are done by Bruno &amp; Kranz, not handed off.</p></div>
+      <div class="card rule"><h3>One contract</h3><p>We are your builder of record: permits, sitework, utilities, the factory and the finish, coordinated by one team.</p></div>
+    </div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap cols2">
+    <div>
+      <p class="kicker">The difference is the outside</p>
+      <h2>Most modular homes look modular. Ours don't.</h2>
+      <p class="lead">Ours are finished in real cedar shingle and clapboard, with trim and roof lines chosen to fit the house next door, or the house it sits behind.</p>
+      <p style="margin-top:20px"><a href="#cedar-match">See how the match works</a></p>
+    </div>
+    <div class="ph">Photo: cedar sample board close-up</div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap cols2">
+    <div><p class="kicker">Where we build</p><p>Narragansett, South Kingstown, North Kingstown, Charlestown, Westerly, Jamestown and the rest of South County. Ask about other Rhode Island towns.</p></div>
+    <div><p class="kicker">Pricing</p><p>Every job is priced per square foot, in writing, before you sign. <span class="flag">[PRICE: starting figure only after pricing is approved]</span></p></div>
+  </div></div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="page" id="p-how-it-works"><div class="band"><div class="wrap">
+  <h1>Five steps from your lot to move-in.</h1>
+  <p class="lead">A modular home is built in two places at once: the house in the factory, the foundation and utilities on your lot. We run both, then bring them together and finish the job by hand.</p>
+  <ol class="steps long">
+    <li><b>Site visit and proposal</b><span>We walk your lot, check access for the crane and delivery, photograph the house your new one needs to match, and send a written, per-square-foot proposal.</span></li>
+    <li><b>Design and permits</b><span>We finalize the floor plan with the factory, choose the exterior details, and handle permits and approvals with your town.</span></li>
+    <li><b>Factory build and site work, at the same time</b><span>While your modules are built indoors, our subcontractors prepare the foundation, utilities and septic or sewer connection.</span></li>
+    <li><b>Set day</b><span>The modules arrive on trucks and are placed on the foundation by crane, usually in a single day.</span></li>
+    <li><b>Finish</b><span>We side the house in cedar, trim it out, finish the interior and connect the utilities. Then we walk it with you and hand over the keys.</span></li>
+  </ol>
+  <p style="margin-top:28px;font-size:18px">One contract, one point of contact, start to finish.</p>
+</div></div></section>
+
+<!-- CEDAR MATCH -->
+<section class="page" id="p-cedar-match"><div class="band"><div class="wrap cols2">
+  <div>
+    <h1>Built in a factory. Finished like it was always here.</h1>
+    <p class="lead">The factory gives you a sound, square, code-built house. What makes it belong on your street is the outside, and that's the part we do ourselves.</p>
+    <h3 style="margin-top:32px">What we match</h3>
+    <ul class="ticks">
+      <li><b>Siding.</b> Cedar shingle or clapboard, with exposure and coursing matched to your existing house.</li>
+      <li><b>Trim.</b> Corner boards, window casings and frieze boards in the profiles your house already has.</li>
+      <li><b>Roof.</b> Pitch, overhang and roofing material chosen to line up with the main house.</li>
+      <li><b>Color and stain.</b> Natural weathering, bleaching oil or paint, matched on a sample board before we start.</li>
+    </ul>
+    <h3 style="margin-top:28px">How we do it</h3>
+    <p style="margin-top:8px">At the site visit we photograph and measure the main house. Before anything is ordered, you approve a cedar sample board made for your job.</p>
+    <p style="margin-top:14px" data-only="B">In historic districts, the exterior has to satisfy the Historic District Commission. We plan materials and profiles for that review from the start, working with your architect.</p>
+    <p style="margin-top:20px;font-size:18px">You'll see the match before we build it.</p>
+  </div>
+  <div class="ph" style="min-height:420px">Photo: sample board beside an existing house</div>
+</div></div></section>
+
+<!-- LEAD A -->
+<section class="page" id="p-adus"><div class="band"><div class="wrap cols2">
+  <div>
+    <h1>Room for family, right in your backyard.</h1>
+    <p class="lead">Recent Rhode Island ADU laws have opened many more lots to accessory dwelling units; in Narragansett, a state-compliant ADU is a permitted use in every residential district. We build them as modular units, then finish them so they look like part of the property, not an add-on.</p>
+    <h3 style="margin-top:28px">Who it's for</h3>
+    <ul class="ticks"><li>A parent who wants to live close, but not in the spare room</li><li>Adult children saving for their own place</li><li>Owners planning to downsize into the ADU and rent or pass on the main house</li></ul>
+    <h3 style="margin-top:24px">What you get</h3>
+    <p style="margin-top:8px">A one- or two-bedroom ADU, built in the factory, set on your foundation, finished in cedar and trim matched to your house, with kitchen, bath and mini-split heating and cooling. <span class="flag">[PRICE: "from $___ per sq ft" or leave out]</span></p>
+    <p style="margin-top:24px"><a class="btn" href="#contact">Check my lot</a></p>
+  </div>
+  <div class="ph" style="min-height:420px">Photo or rendering: ADU beside a cedar-shingled main house</div>
+</div></div></section>
+
+<!-- LEAD B -->
+<section class="page" id="p-coastal-historic"><div class="band"><div class="wrap cols2">
+  <div>
+    <h1>A modular home that belongs on the shore, and on a historic street.</h1>
+    <p class="lead">Standard modular homes often struggle in Rhode Island's historic districts and coastal zones, on materials, profiles and engineering. We plan for those reviews from day one: cedar exteriors, period trim and roof lines, and a design built with your architect and engineer.</p>
+    <h3 style="margin-top:28px">Who it's for</h3>
+    <ul class="ticks"><li>Lot owners in Newport, Wickford, Bristol and Providence's historic neighborhoods</li><li>Owners replacing an aging cottage or rebuilding after a storm</li><li>Buyers who want modular speed without the modular look</li></ul>
+    <h3 style="margin-top:24px">What we coordinate</h3>
+    <p style="margin-top:8px">Architect and engineer, Historic District Commission or coastal permitting, the factory, the foundation, and the cedar finish.</p>
+    <p style="margin-top:24px"><a class="btn" href="#contact">Talk about your lot</a></p>
+  </div>
+  <div class="ph" style="min-height:420px">Photo: shingle-style house on a coastal lot</div>
+</div></div></section>
+
+<!-- LEAD C -->
+<section class="page" id="p-rental"><div class="band"><div class="wrap cols2">
+  <div>
+    <h1>Built over winter. Booking by summer.</h1>
+    <p class="lead">A modular ADU or cottage is built in the factory while your site is prepared, so a winter start can mean a summer opening. We plan the schedule backward from the season, and finish the outside in the cedar look that coastal renters look for.</p>
+    <h3 style="margin-top:28px">What we'll show you</h3>
+    <p style="margin-top:8px">A month-by-month schedule for your lot, and a sample of the rental numbers so you can run your own.</p>
+    <h3 style="margin-top:24px">Before you plan</h3>
+    <p style="margin-top:8px">Short-term rental rules in Narragansett and other towns are changing; check your town's current permit rules before you count on rental income.</p>
+    <p style="margin-top:24px"><a class="btn" href="#contact">Get my build timeline</a></p>
+  </div>
+  <div class="ph" style="min-height:420px">Photo: finished ADU set for guests, porch and outdoor shower</div>
+</div></div></section>
+
+<!-- ABOUT -->
+<section class="page" id="p-about"><div class="band"><div class="wrap cols2">
+  <div>
+    <h1>A Rhode Island builder, from Narragansett.</h1>
+    <p class="lead">Bruno &amp; Kranz was started to build homes the way the coast deserves: quickly, soundly, and finished by hand. We manage every modular job as builder of record, and we do the cedar and finish work ourselves, because that's what people see.</p>
+    <p style="margin-top:18px" class="flag">[Founder bios: one or two sentences each, to write with DJ]</p>
+    <p style="margin-top:18px">RI Registered Contractor <span class="flag">#[REG #]</span>. Fully insured.</p>
+  </div>
+  <div class="ph" style="min-height:360px">Photo: founders on a job site or with the cedar sample board</div>
+</div></div></section>
+
+<!-- QUESTIONS -->
+<section class="page" id="p-questions"><div class="band"><div class="wrap">
+  <h1>Questions</h1>
+  <div style="margin-top:28px">
+    <details open><summary>Is a modular home the same as a mobile or manufactured home?</summary><p>No. Modular homes are built to the same Rhode Island building code as site-built homes and sit on a permanent foundation. Manufactured (mobile) homes are built to a different, federal standard.</p></details>
+    <details><summary>Will it look modular?</summary><p>Not when we're done. The factory builds the structure; we finish the outside in cedar, with trim and roof details chosen for your street.</p></details>
+    <details><summary>How long does it take?</summary><p>It depends on permits, the factory's schedule and your site. You'll get a written schedule for your lot with your proposal.</p></details>
+    <details><summary>What does it cost?</summary><p>We price per square foot, in writing, after a site visit. <span class="flag">[PRICE]</span> Site conditions such as septic, ledge or flood-zone foundations are priced separately and shown line by line.</p></details>
+    <details><summary>Who do I deal with?</summary><p>Bruno &amp; Kranz, start to finish. We're the builder of record and your single point of contact; licensed electricians, plumbers and other trades work under our contract.</p></details>
+    <details><summary>Are you licensed?</summary><p>Rhode Island registers general contractors rather than licensing them. We are RI Registered Contractor <span class="flag">#[REG #]</span> and fully insured.</p></details>
+    <details data-only="A"><summary>Can I build an ADU on my lot?</summary><p>Often, yes. It depends on your town, lot size, and septic or sewer. We check before you spend anything.</p></details>
+    <details data-only="B"><summary>Can modular pass Historic District Commission review?</summary><p>It depends on the design, and that's where the exterior matters. We plan materials and profiles for the review with your architect.</p></details>
+    <details data-only="C"><summary>Can you guarantee it's ready for summer?</summary><p>No builder can promise permit timing. We'll show you a realistic schedule and the dates it depends on.</p></details>
+  </div>
+</div></div></section>
+
+<!-- CONTACT -->
+<section class="page" id="p-contact"><div class="band"><div class="wrap cols2">
+  <div>
+    <h1>Tell us about your project.</h1>
+    <p class="lead">We reply within one business day. Most projects start with a site visit.</p>
+    <p style="margin-top:22px;font-size:18px">Call or text <a class="tel" href="tel:+14014801387">401-480-1387</a></p>
+    <p class="note" style="margin-top:6px">Email: <span class="flag">[EMAIL]</span></p>
+  </div>
+  <form id="lead" novalidate>
+    <label>Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+    <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+    <label>Property address or town<input id="f-town" name="town" autocomplete="street-address"></label>
+    <label>What are you thinking about?
+      <select id="f-type" name="type"><option>ADU</option><option>New home</option><option>Replacing an existing house</option><option>Rental unit</option><option>Not sure yet</option></select></label>
+    <label>Timeline
+      <select id="f-when" name="when"><option>This year</option><option>Next year</option><option>Just exploring</option></select></label>
+    <label>Anything else we should know?<textarea id="f-more" name="more"></textarea></label>
+    <button class="btn" type="submit">Send</button>
+    <p class="note" id="formMsg" role="status">Preview only: this form isn't connected yet, so nothing is sent.</p>
+  </form>
+</div></div></section>
+</main>
+
+<section class="cta band"><div class="wrap">
+  <div><h2 id="ctaH">Tell us about your lot.</h2><p style="color:#DCE3E8;margin-top:8px">We'll walk it with you, look at the house it needs to match, and send a written proposal.</p></div>
+  <a class="btn" href="#contact">Book a site visit</a>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><img src="logo-arched-reversed.svg" alt="Bruno &amp; Kranz Modular Homes" width="154" height="60" style="display:block;height:60px;width:auto;margin-bottom:10px">Narragansett, Rhode Island<br><a class="tel" href="tel:+14014801387">401-480-1387</a> · [EMAIL]</div>
+  <div><a href="https://github.com/dbruno29/bruno-kranz-website" style="color:inherit;text-decoration:none">RI</a> Registered Contractor #[REG #] · Fully insured<br>© 2027 Bruno &amp; Kranz [LLC legal name]</div>
+</div></footer>
+
+<script>
+{
+const V={
+ A:{h:"An ADU that looks like it was always there.",s:"Factory-built for speed and quality. Finished on site in cedar, trim and roofline matched to your home.",b:["Start your ADU","#adus"],l:["How the match works","#cedar-match"],t:"Built to match.",c:"Find out what fits on your lot."},
+ B:{h:"Modular homes built for Rhode Island's coast and historic streets.",s:"Factory precision, finished by hand in cedar shingle and clapboard, designed to fit the neighborhood and the review boards.",b:["Talk about your lot","#coastal-historic"],l:["See our craft","#cedar-match"],t:"Coastal craft, factory precision.",c:"Tell us about your lot and the approvals it needs."},
+ C:{h:"Built in the factory over winter. Ready for guests by summer.",s:"A modular ADU or cottage in South County, scheduled around rental season and finished in the cedar look renters book.",b:["See the build timeline","#rental"],l:["How it works","#how-it-works"],t:"Built over winter. Ready by summer.",c:"See the build timeline for your lot."}};
+const pages=["home","how-it-works","cedar-match","adus","coastal-historic","rental","about","questions","contact"];
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+let pos=get("bk-pos")||"A",tag=get("bk-tag")||"on";
+const $=id=>document.getElementById(id);
+function apply(){
+  const v=V[pos]||V.A;
+  $("heroH").textContent=v.h;$("heroS").textContent=v.s;
+  $("heroB").textContent=v.b[0];$("heroB").href=v.b[1];
+  $("heroL").textContent=v.l[0];$("heroL").href=v.l[1];
+  $("tagline").textContent=tag==="on"?v.t:"";
+  $("ctaH").textContent=v.c;
+  document.querySelectorAll("#posSeg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.pos===pos));
+  document.querySelectorAll("#tagSeg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.tag===tag));
+  document.querySelectorAll("[data-only]").forEach(e=>{e.style.display=e.dataset.only===pos?"":"none"});
+  document.querySelectorAll(".nav a[data-lead]").forEach(a=>{a.style.fontWeight=a.dataset.lead===pos?"600":""});
+}
+function route(){
+  let h=location.hash.slice(1);if(!pages.includes(h))h="home";
+  pages.forEach(p=>$("p-"+p).classList.toggle("on",p===h));
+  document.querySelectorAll(".nav a").forEach(a=>{if(a.getAttribute("href")==="#"+h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  window.scrollTo(0,0);
+}
+$("posSeg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;pos=b.dataset.pos;put("bk-pos",pos);apply()});
+$("tagSeg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tag=b.dataset.tag;put("bk-tag",tag);apply()});
+$("lead").addEventListener("submit",e=>{e.preventDefault();$("formMsg").textContent="Preview only: nothing was sent. On the live site this form will go to the business inbox."});
+window.addEventListener("hashchange",route);
+apply();route();
+}
+</script>
+</body>
+</html>
