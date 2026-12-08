@@ -64,6 +64,12 @@ header.top{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
 .steps.long li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:0 14px}.steps.long li::before{grid-row:span 2;margin:0}
 .ticks{padding-left:20px;margin:12px 0 0}.ticks li{margin-bottom:8px}
 .ph{border:1px dashed var(--line);border-radius:8px;min-height:220px;display:grid;place-items:center;color:var(--muted);font-size:14px;padding:16px;text-align:center;background:var(--card)}
+.photo{position:relative;margin:0;border-radius:8px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:6px 10px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(15,28,38,.75))}
+.photo figcaption a{color:#fff}
+.photo .nophoto-note{display:none}
+.photo.nophoto img{display:none}.photo.nophoto .nophoto-note{display:grid;place-items:center;height:100%;color:var(--muted);font-size:14px}
 .flag{color:var(--cedar);font-weight:600}
 .lead{font-size:18px;color:var(--muted);max-width:720px;margin-top:14px}
 .page{display:none}.page.on{display:block}
@@ -185,8 +191,9 @@ footer a{color:#E9D3BF}
       <p class="lead">Ours are finished in real cedar shingle and clapboard, with trim and roof lines chosen to fit the house next door, or the house it sits behind.</p>
       <p style="margin-top:20px"><a href="#cedar-match">See how the match works</a></p>
     </div>
-    <div class="ph">Photo: cedar sample board close-up</div>
+    <figure class="photo" style="aspect-ratio:4/3"><img src="https://images.unsplash.com/photo-1788740878181-169fdba83435?auto=format&fit=crop&w=1400&q=80" alt="Cedar shingle siding beside a painted screen door" loading="lazy" onerror="this.parentNode.classList.add('nophoto')"><span class="nophoto-note">Photo: cedar shingle detail</span><figcaption>Representative photo · <a href="https://unsplash.com/photos/blue-screen-door-on-shingled-house-2K4DRpRn28I" rel="noopener">rainathan / Unsplash</a></figcaption></figure>
   </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap"><figure class="photo" style="aspect-ratio:21/9"><img src="https://images.unsplash.com/photo-1686950429623-abb1ef6ea8e8?auto=format&fit=crop&w=1400&q=80" alt="Shingled cottage on a beach bluff above the ocean" loading="lazy" onerror="this.parentNode.classList.add('nophoto')"><span class="nophoto-note">Photo: South County shoreline</span><figcaption>Representative photo · <a href="https://unsplash.com/photos/a-house-sitting-on-top-of-a-sandy-beach-next-to-the-ocean-SfBcl6RMQvs" rel="noopener">Lisa Forkner / Unsplash</a></figcaption></figure></div></div>
   <div class="band" style="padding-top:0"><div class="wrap cols2">
     <div><p class="kicker">Where we build</p><p>Narragansett, South Kingstown, North Kingstown, Charlestown, Westerly, Jamestown and the rest of South County. Ask about other Rhode Island towns.</p></div>
     <div><p class="kicker">Pricing</p><p>Every job is priced per square foot, in writing, before you sign. <span class="flag">[PRICE: starting figure only after pricing is approved]</span></p></div>
@@ -197,6 +204,7 @@ footer a{color:#E9D3BF}
 <section class="page" id="p-how-it-works"><div class="band"><div class="wrap">
   <h1>Five steps from your lot to move-in.</h1>
   <p class="lead">A modular home is built in two places at once: the house in the factory, the foundation and utilities on your lot. We run both, then bring them together and finish the job by hand.</p>
+  <div style="margin-top:28px;max-width:900px"><figure class="photo" style="aspect-ratio:16/9"><img src="https://images.unsplash.com/photo-1631639323240-78343e2016a4?auto=format&fit=crop&w=1400&q=80" alt="A crane lifting a house section into place" loading="lazy" onerror="this.parentNode.classList.add('nophoto')"><span class="nophoto-note">Photo: crane setting a house section</span><figcaption>Representative photo · <a href="https://unsplash.com/photos/a-crane-is-lifting-a-house-into-the-air--dAehJRDM2w" rel="noopener">Jason Jarrach / Unsplash</a></figcaption></figure></div>
   <ol class="steps long">
     <li><b>Site visit and proposal</b><span>We walk your lot, check access for the crane and delivery, photograph the house your new one needs to match, and send a written, per-square-foot proposal.</span></li>
     <li><b>Design and permits</b><span>We finalize the floor plan with the factory, choose the exterior details, and handle permits and approvals with your town.</span></li>
@@ -224,7 +232,7 @@ footer a{color:#E9D3BF}
     <p style="margin-top:14px" data-only="B">In historic districts, the exterior has to satisfy the Historic District Commission. We plan materials and profiles for that review from the start, working with your architect.</p>
     <p style="margin-top:20px;font-size:18px">You'll see the match before we build it.</p>
   </div>
-  <div class="ph" style="min-height:420px">Photo: sample board beside an existing house</div>
+  <figure class="photo" style="aspect-ratio:4/5"><img src="https://images.unsplash.com/photo-1631149784601-8e6c266b046a?auto=format&fit=crop&w=1400&q=80" alt="Gray-shingled house and garden in Chatham, Massachusetts" loading="lazy" onerror="this.parentNode.classList.add('nophoto')"><span class="nophoto-note">Photo: shingled house</span><figcaption>Representative photo · <a href="https://unsplash.com/photos/white-and-gray-wooden-house-near-green-trees-under-white-clouds-during-daytime-Qjc6QtIEjjg" rel="noopener">Omri D. Cohen / Unsplash</a></figcaption></figure>
 </div></div></section>
 
 <!-- LEAD A -->
@@ -238,7 +246,7 @@ footer a{color:#E9D3BF}
     <p style="margin-top:8px">A one- or two-bedroom ADU, built in the factory, set on your foundation, finished in cedar and trim matched to your house, with kitchen, bath and mini-split heating and cooling. <span class="flag">[PRICE: "from $___ per sq ft" or leave out]</span></p>
     <p style="margin-top:24px"><a class="btn" href="#contact">Check my lot</a></p>
   </div>
-  <div class="ph" style="min-height:420px">Photo or rendering: ADU beside a cedar-shingled main house</div>
+  <figure class="photo" style="aspect-ratio:4/5"><img src="https://images.unsplash.com/photo-1631149784540-d0f6be3b8c7f?auto=format&fit=crop&w=1400&q=80" alt="Small gray-shingled cottage in a Cape Cod yard" loading="lazy" onerror="this.parentNode.classList.add('nophoto')"><span class="nophoto-note">Photo: shingled cottage</span><figcaption>Representative photo · <a href="https://unsplash.com/photos/white-wooden-house-surrounded-by-green-trees-under-blue-sky-during-daytime-S5gUvMmFKtk" rel="noopener">Omri D. Cohen / Unsplash</a></figcaption></figure>
 </div></div></section>
 
 <!-- LEAD B -->
@@ -252,7 +260,7 @@ footer a{color:#E9D3BF}
     <p style="margin-top:8px">Architect and engineer, Historic District Commission or coastal permitting, the factory, the foundation, and the cedar finish.</p>
     <p style="margin-top:24px"><a class="btn" href="#contact">Talk about your lot</a></p>
   </div>
-  <div class="ph" style="min-height:420px">Photo: shingle-style house on a coastal lot</div>
+  <figure class="photo" style="aspect-ratio:4/5"><img src="https://images.unsplash.com/photo-1686950429623-abb1ef6ea8e8?auto=format&fit=crop&w=1400&q=80" alt="Shingled cottage on a beach bluff above the ocean" loading="lazy" onerror="this.parentNode.classList.add('nophoto')"><span class="nophoto-note">Photo: coastal cottage</span><figcaption>Representative photo · <a href="https://unsplash.com/photos/a-house-sitting-on-top-of-a-sandy-beach-next-to-the-ocean-SfBcl6RMQvs" rel="noopener">Lisa Forkner / Unsplash</a></figcaption></figure>
 </div></div></section>
 
 <!-- LEAD C -->
@@ -266,7 +274,7 @@ footer a{color:#E9D3BF}
     <p style="margin-top:8px">Short-term rental rules in Narragansett and other towns are changing; check your town's current permit rules before you count on rental income.</p>
     <p style="margin-top:24px"><a class="btn" href="#contact">Get my build timeline</a></p>
   </div>
-  <div class="ph" style="min-height:420px">Photo: finished ADU set for guests, porch and outdoor shower</div>
+  <figure class="photo" style="aspect-ratio:4/5"><img src="https://images.unsplash.com/photo-1782556987645-18612d06ac75?auto=format&fit=crop&w=1400&q=80" alt="Coastal house with a lawn overlooking a bay and boats" loading="lazy" onerror="this.parentNode.classList.add('nophoto')"><span class="nophoto-note">Photo: coastal house</span><figcaption>Representative photo · <a href="https://unsplash.com/photos/coastal-house-with-a-lawn-overlooking-a-bay-and-boats-G0WEDRP8Rfg" rel="noopener">MV Vacation / Unsplash</a></figcaption></figure>
 </div></div></section>
 
 <!-- ABOUT -->
